@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_map_standard"
+        android:title="Standard (Mapnik)"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_map_topo"
+        android:title="Topographic (Terrain)"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_map_sat"
+        android:title="Satellite (USGS Sat)"
+        app:showAsAction="never" />
+</menu>

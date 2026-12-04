@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ExploreMap</string>
+    <string name="search_hint">Cari lokasi atau alamat...</string>
+    <string name="active_location_info">Lokasi Terpilih</string>
+    <string name="coordinate_navigation">Navigasi Koordinat</string>
+    <string name="distance_calculator">Kalkulator Jarak</string>
+    <string name="btn_calculate">Hitung Jarak</string>
+    <string name="btn_go">Tuju Koordinat</string>
+</resources>
